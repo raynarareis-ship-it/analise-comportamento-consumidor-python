@@ -6,7 +6,7 @@ Análise exploratória em Python do histórico de visitas de uma loja de varejo 
 
 ## Equipe
 
-- Raynara dos Reis de Oliveira (equipe de uma integrante; todas as etapas feitas por ela)
+- Raynara dos Reis de Oliveira (fiz o desafio sozinha, em todas as etapas)
 
 ## A base
 
@@ -23,7 +23,7 @@ Análise exploratória em Python do histórico de visitas de uma loja de varejo 
 - **44,2%** das visitas viraram compra. O valor gasto é assimétrico: média de R$ 266 e mediana de R$ 157.
 - **Dias:** sábado (50,6%) e domingo (50,0%) convertem mais, e terça (38,1%) converte menos. A diferença **não é estatisticamente significativa** (qui-quadrado, valor-p ≈ 0,31).
 - **Categorias:** Alimentos converte mais (53,9%), mas Eletrônicos, que converte menos (33,6%), gera a **maior receita** (≈ R$ 44,8 mil, 38% do total).
-- **Desconto:** visitas com desconto convertem **48,2%** contra **40,9%** sem desconto (+7,3 p.p.). O teste qui-quadrado deu **valor-p ≈ 0,024 < 0,05**, então rejeitamos a hipótese de que as taxas são iguais. O efeito aparece em todas as categorias, mas o desconto **não aumenta o valor gasto** por compra (teste t de Welch, valor-p ≈ 0,74).
+- **Desconto:** visitas com desconto convertem **48,2%** contra **40,9%** sem desconto (+7,3 p.p.). O teste qui-quadrado deu **valor-p ≈ 0,024 < 0,05**, então rejeitei a hipótese de que as taxas são iguais. O efeito aparece em todas as categorias, mas o desconto **não aumenta o valor gasto** por compra (teste t de Welch, valor-p ≈ 0,74).
 - **Recomendação:** direcionar o desconto às categorias em que ele mais muda a conversão (Eletrônicos, Vestuário e Beleza) e validar com um experimento controlado, já que associação não prova causa.
 
 ## Arquivos
