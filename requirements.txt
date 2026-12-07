@@ -1,5 +1,4 @@
 pandas
 matplotlib
-statsmodels
-notebook
-ipykernel
+scipy
+jupyter
